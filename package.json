@@ -54,21 +54,21 @@
     "zod": "4.6.7"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.11.1",
-    "@playwright/test": "1.64.1",
-    "@tailwindcss/postcss": "4.3.3",
-    "@types/node": "24.10.0",
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "1.66.1",
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "26.6.12",
     "@types/pdfkit": "^0.17.7",
     "@types/pg": "8.15.5",
-    "@types/react": "19.2.2",
-    "@types/react-dom": "19.2.2",
-    "eslint": "9.39.1",
-    "eslint-config-next": "16.4.3",
-    "postcss": "8.5.31",
-    "prisma": "7.10.1",
-    "tailwindcss": "4.3.3",
-    "tsx": "4.20.6",
-    "typescript": "6.0.2",
-    "vitest": "4.1.12"
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "eslint": "10.17.0",
+    "eslint-config-next": "16.5.3",
+    "postcss": "8.5.35",
+    "prisma": "8.0.1",
+    "tailwindcss": "4.3.5",
+    "tsx": "4.23.16",
+    "typescript": "7.1.2",
+    "vitest": "5.1.2"
   }
 }
